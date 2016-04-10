@@ -32,8 +32,10 @@
 - *PreunScripts* - get content of the package's pre-uninstall script
 - *PostunScripts* - get content of the package's post-uninstall script
 - *Size* - a total size, in bytes, of every file installed by a package
-- *BaseFileNames - a list of all base names files in package
-
+- *BaseFileNames* - a list of all base names files in package
+- *DirNames* - a list of all dirs in package
+- *RequiresNames* - a list of capabilities the package requires
+- *DirIndexes* - indexes of dir for link between the file name and directory
 
 
         using (RpmReader reader = new RpmReader("<file>"))
