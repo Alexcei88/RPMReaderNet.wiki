@@ -19,6 +19,13 @@
 - *Description* - a description of the package
 - *BuildTime* - a build time of the package
 - *BuildHost* - a host hame where was build package
+- *Distribution* - a group name of packages, of which this package is a part
+- *Vendor* - a name of the entity that is responsible for a package 
+- *License* - a license of the package
+- *Packager* - a name and contact information for the person or persons who built the package
+- *Changelog* - a log or record of all or all notable changes made to a package
+- *Source* - A original source files name
+
 
 + Checking a file that it has a rpm format. 
 
