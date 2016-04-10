@@ -24,10 +24,17 @@
 - *License* - a license of the package
 - *Packager* - a name and contact information for the person or persons who built the package
 - *Changelog* - a log or record of all or all notable changes made to a package
-- *Source* - A original source files name
+- *Source* - a original source files name
+- *SourceRpm* - a name of the source package from which this binary package was builtChecking a file that it has a rpm format. 
+- *Arch* - a architecture for which the package was built
+- *PreinScripts* - get content of the package's pre-install script
+- *PostinScripts* - get content of the package's post-install script
+- *PreunScripts* - get content of the package's pre-uninstall script
+- *PostunScripts* - get content of the package's post-uninstall script
+- *Size* - a total size, in bytes, of every file installed by a package
+- *BaseFileNames - a list of all base names files in package
 
 
-+ Checking a file that it has a rpm format. 
 
         using (RpmReader reader = new RpmReader("<file>"))
         {
