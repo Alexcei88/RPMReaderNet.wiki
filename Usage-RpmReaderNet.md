@@ -8,16 +8,17 @@
               string version = reader.Version; // read version package
               string commonInfo = reader.ToString(); // override method ToString() for getting a common information about package
         }
-All supporting properties  
 
-- Name - a name of the package
-- Version - a version of the package
-- Release - a release number of the package
-- Serial - a serial number of the package
-- Summary - a summary information about the package
-- Description - a description of the package
-- BuildTime - a build time of the package
-- BuildHost - a host hame where was build package
+**All supporting properties:**
+
+- *Name* - a name of the package
+- *Version* - a version of the package
+- *Release* - a release number of the package
+- *Serial* - a serial number of the package
+- *Summary* - a summary information about the package
+- *Description* - a description of the package
+- *BuildTime* - a build time of the package
+- *BuildHost* - a host hame where was build package
 
 + Checking a file that it has a rpm format. 
 
