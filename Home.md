@@ -5,9 +5,8 @@
 
 ## RpmReaderNet
 
-The library allows you to read information, validate format and extract files from a rpm file. The class RpmReader 
-supports this functionality. It has properties for getting information about package. All supporting properties  
-
+The library allows you to read information, validate format and extract files from a rpm file. The main class `RpmReader` 
+execute this functionality. It has properties for getting information about package and. 
 
 ### Usage
 
@@ -19,6 +18,8 @@ supports this functionality. It has properties for getting information about pac
               string version = reader.Version; // read version package
               string commonInfo = reader.ToString(); // override method ToString() for getting a common information about package
         }
+All supporting properties  
+
 
 + Checking a file that it has a rpm format. 
 
@@ -26,6 +27,7 @@ supports this functionality. It has properties for getting information about pac
         {
             bool isRpm = reader.Validate();
         }
+The method `Validate` returns true if file has a rpm format else false.
 
 + Extracting files from package
 
@@ -33,6 +35,7 @@ supports this functionality. It has properties for getting information about pac
         {
             reader.ExtractPackage("<destfolder>");
         }
+The method `ExtractPackage` takes one argument - root destinition folder where to extract files.
 
 ## Rpm
 
