@@ -1,4 +1,4 @@
-HOME# 
+# HOME
 
 **RpmReaderNet** is . <br>
 **Rpm**- is program based on **RpmReaderNet** for executing queries to a rpm file for getting information about file.
