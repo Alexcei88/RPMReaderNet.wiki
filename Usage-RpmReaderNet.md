@@ -36,7 +36,16 @@
 - *DirNames* - a list of all dirs in package
 - *RequiresNames* - a list of capabilities the package requires
 - *DirIndexes* - indexes of dir for link between the file name and directory
-
+- *FileUserNames* - a owner, in alphanumeric form, of each of the files that comprise the package
+- *FileGroupNames* - a group, in alphanumeric form, of each of the files that comprise the package
+- *FileSize* - a size, in bytes, of each of the files that comprise the package
+- *MD5Files* - a MD5 checksum for each of the files that comprise the package
+- *MD5Signature* - a MD5 signature of package
+- *GPGSignature* - a GPG signature of package
+- *PGPSignature* - a PGP signature of package
+- *SHA1Signature* - a SHA hash of package
+- *DSASignature* - a DSA signature of package
+- *RSASignature* - a RSA signature of package
 
         using (RpmReader reader = new RpmReader("<file>"))
         {
