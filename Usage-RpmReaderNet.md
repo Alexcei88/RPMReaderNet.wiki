@@ -40,7 +40,7 @@
     - *FileGroupNames* - a group, in alphanumeric form, of each of the files that comprise the package
     - *FileSize* - a size, in bytes, of each of the files that comprise the package
     - *MD5Files* - a MD5 checksum for each of the files that comprise the package
-    - *MD5Signature* - a MD5 signature of package
+    - *MD5Signature* - MD5 signatures of files from package
     - *GPGSignature* - a GPG signature of package
     - *PGPSignature* - a PGP signature of package
     - *SHA1Signature* - a SHA hash of package
