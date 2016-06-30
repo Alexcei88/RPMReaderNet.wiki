@@ -47,15 +47,15 @@
     - *DSASignature* - a DSA signature of package
     - *RSASignature* - a RSA signature of package
 
-+ Checking a file valid rpm format
++ Checking the file that it has valid rpm format
 
         using (RpmReader reader = new RpmReader("<file>"))
         {
             bool isRpm = reader.Validate();
         }
-The method `Validate` returns true if file has a rpm format else false.
+The method `Validate` returns true if the file has a rpm format else false.
 
-+ Extracting files from package
++ Extracting all files from package
 
         using (RpmReader reader = new RpmReader("<file>"))
         {
