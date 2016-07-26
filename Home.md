@@ -1,18 +1,18 @@
 # HOME
 
-**RpmReaderNet** is . <br>
-**Rpm** is program based on **RpmReaderNet** for executing queries to a rpm file for getting information about file.
+**RpmReaderNetLib** is a library for reading and extracting files from a rpm file. <br>
+**RpmNet** is a program based on **RpmReaderNet** for executing queries to a rpm file for getting information about file.
 
-## RpmReaderNet
+## RpmReaderNetLib
 
-The library allows you to read information, validate format and extract files from a rpm file. The main class `RpmReader` 
-execute this functionality. It has properties for getting information about package and. 
+The library allows you to read information, check format and extract files from a rpm file. The class `RpmReader` 
+has a corresponding function. It has properties for getting information about rpm file. 
 
 ### Usage
 
 [See examples](https://github.com/Alexcei88/RPMReaderNet/wiki/Usage-RpmReaderNet)
 
-## Rpm
+## RpmNet
 
 A List all commands that support the program
 
