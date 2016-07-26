@@ -5,8 +5,9 @@ Build the project and after the run the output file `RpmNetSetup.msi`. The progr
 ### Help
 
 Call the program with option `help` for getting help about program. 
-You get list all commands that are supported by the _RpmNet_ program. \n
-For getting a help about every command you need call the program with option having the value of the command name. It prints help about using command.
+You get list all commands that are supported by the _RpmNet_ program.
+
+For getting a help about every command you need call the program with option having the value of the command name. 
 
 ### Examples
 
