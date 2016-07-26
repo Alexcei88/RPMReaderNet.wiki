@@ -61,4 +61,4 @@ The method `Validate` returns true if the file has a rpm format else false.
         {
             reader.ExtractPackage("<destfolder>");
         }
-The method `ExtractPackage` takes one argument - root destinition folder where to extract files.
+The method `ExtractPackage` takes one argument - a root destinition folder where to extract files.
