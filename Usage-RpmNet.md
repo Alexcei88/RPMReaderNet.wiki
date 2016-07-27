@@ -8,6 +8,12 @@ Call the program with option `help` for getting help about program.
 You will get a list all commands that are supported by the _RpmNet_ program.
 
 For getting a help about every command you need call the program with option having the value of the command name. 
+A list all commands that are supported by the _RpmNet_ program.
+
+info - prints a common information about package
+filelist - prints a list all files in package
+script - prints the contents of scripts
+extract - extracts all files from package
 
 ### Examples
 
