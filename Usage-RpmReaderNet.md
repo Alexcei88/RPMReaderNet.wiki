@@ -53,7 +53,7 @@
         {
             bool isRpm = reader.Validate();
         }
-The method `Validate` returns true if the file has a rpm format else false.
+The method `Validate` returns true if the file is matched rpm format else false.
 
 + Extracting all files from package
 
